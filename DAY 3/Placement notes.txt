@@ -1,3 +1,35 @@
 Git:
     -Version Control and more
 GitHub:
+    -git remote add origin https://github.com/dk4t
+
+Git Setup
+git int
+git add
+git commit "M"
+git log --online
+
+
+Git Branch
+git Branch<Branch - Branch name>
+git checkout<Branch - Branch value>
+git make<Branch value>
+
+git readme
+
+MongoDB:
+    We will use query
+    vv.collectionname 
+    -No structure
+        No Sql does not mean, not having any sql queries or schemea, it has schema but it is a flexible schema.
+
+
+https://github.com/dk4time/sist-springboot-28
+
+mongodb atlas
+mongodb compass
+
+
+
+
+

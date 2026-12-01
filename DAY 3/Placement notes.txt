@@ -61,6 +61,8 @@ Workflow Confis
 
 How to Submit the doc:
 
+install an extension vscode named Markdown Preview Mermaid support to view the md files.
+
 The file format should be Mark Down File:
 projectname_db.md (the name should be in camel case)
 

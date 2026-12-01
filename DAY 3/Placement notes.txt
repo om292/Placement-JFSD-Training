@@ -62,7 +62,7 @@ Workflow Confis
 How to Submit the doc:
 
 The file format should be Mark Down File:
-projectName_db.md (the name should be in camel case)
+projectname_db.md (the name should be in camel case)
 
 Collection List:
 The first Table should be The collection names and for every collection, need sample data, if i have 5 collection, i need 5 json files. 

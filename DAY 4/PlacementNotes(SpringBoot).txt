@@ -9,6 +9,8 @@ Frontend:
   it is a place where the data is displayed
 
 Spring Framework:
+  ->Will handle the object management
+
   3 main terms:
     Library|API|Framework
     
@@ -31,9 +33,9 @@ Spring Framework:
   Repo
     ->The guy who handles the storage(Database)
 
-
-
-
+  Inversion of control(IoC):
+    ->Inversion of Control (IoC) in Spring Boot is a design principle where the Spring IoC container manages the creation, lifecycle, and wiring of application objects (beans) instead of your code creating and managing them manually.
+    ->Bean Creation & Lifecycle: Spring scans your application (via @SpringBootApplication), instantiates classes annotated with stereotypes like @Component, @Service, @Repository, or @Controller, and destroys them cleanly when the app shuts down.
 
 
 

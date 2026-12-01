@@ -22,7 +22,14 @@ Spring Framework:
       ->Framework will call the Program
       ->ex:Hostel : we have to follow the rules of the hostel
 
-  
+  Object Management|Dependency Management|Application Infrastructure
+
+  Controller:
+    ->is a person who handles all the http request and responses.
+  Service:
+    ->Business Logic
+  Repo
+    ->The guy who handles the storage(Database)
 
 
 

@@ -30,6 +30,45 @@ mongodb atlas
 mongodb compass
 
 
+Project:
+*flow Control(work flow)
+*Business route
+user will raise the request -> Draft ->(After Submit)Pending->Approved->Closed->Stored in packet
+SLA-Service level Agreement(user req smt, it is raised to a reviewer, he has to take some decision,but he has yet to take, how long should i keep the req in pending? there should be a limit like 1day 2day or smt, it cant stay in pending indefinitely, in this case if the reviwer does not review and set time elapses, then the req will escalate to admin, then the reviewer will get punished).
+The admins reassingns the reviewer, if the user wants a specific reviewer(db.request.find <name>assigned to <name>)
+
+lets say the user deletes the draft, will it be a soft delete or hard delete? what is hard and soft delete? soft delete is like the recycle bin, it deletes but the data can be retrived when we want , but hard delete will permanantly delete things. lets say we want suspend a guy for 5 days should we do hard delete or soft delete? we should do a soft delete.
+
+
+Done by me:
+Users
+admin 1->* Reviewer
+Reviewer 1->* Requests
+System 1->* Admins
+Reviewer 1->* Approvals *<-1 Admins
+
+Requests -> pending,draft,approved
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

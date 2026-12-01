@@ -39,6 +39,11 @@ Spring Framework:
 
 
 
+install the package from spring initializr
+then
+group name = com.user
+artifact = management
+dependencies = spring web
 
 
 

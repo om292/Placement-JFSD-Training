@@ -41,7 +41,7 @@ lets say the user deletes the draft, will it be a soft delete or hard delete? wh
 
 
 Done by me:
-Users
+Users 
 admin 1->* Reviewer
 Reviewer 1->* Requests
 System 1->* Admins
@@ -49,14 +49,24 @@ Reviewer 1->* Approvals *<-1 Admins
 
 Requests -> pending,draft,approved
 
+Collection     |    Why we need    |  How to implement it
+User
+Audit-logs
+Workflow Confis
 
+How to Submit the doc
+Collection List:
+The first Table should be The collection names and for every collection, need sample data, if i have 5 collection, i need 5 json files. 
 
+Why the collection Exitst:
+colllection name| Why the collection exist
 
+The Diagram:(ER Diagram)
 
+Relation Table:
+    Every Relation should be mentioned
 
-
-
-
+if its 1-1 go with embedded  if its 1-* go with reference
 
 
 

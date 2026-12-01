@@ -1,1 +1,47 @@
 
+Server:
+Server is nothing but a hard disk with a memory that is accessed via internet.
+How is the file is accessed through the server? By a URL, URL is nothing but the path the server has to follow to get the file
+
+Backend:
+  it is a place where we will write the business logic of a application.
+Frontend:
+  it is a place where the data is displayed
+
+Spring Framework:
+  3 main terms:
+    Library|API|Framework
+    
+    Library:
+      -> it is the place where we have a lot of fuctions. ie Library is a group of functions. for example: Math is library, and sqrt is a function.
+      -> A function is a code that can be reused
+    API:
+      ->Program will call the API
+      ->ex:House- in our house we can do whatever we want
+    FrameWork:
+      ->Framework will call the Program
+      ->ex:Hostel : we have to follow the rules of the hostel
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

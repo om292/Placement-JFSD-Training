@@ -45,11 +45,15 @@ group name = com.user
 artifact = management
 dependencies = spring web
 
+dependencies:
+  ->Spring Web Web
+  ->Spring Boot DevTools Developer Tools
+  ->Validation I/O
+  ->Lombok
 
-
-
-
-
+If we do not have maven in the system we run the maven cmds by using
+      -> ./mvnw     (instead of just mvn)
+      -> ex:./mvnw clean install
 
 
 

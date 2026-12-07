@@ -1,0 +1,21 @@
+# 7-12-26
+
+## **Task decomposition prompts**
+
+hey i need to build a project for my class called AI-41 NGO Donation Insight and Thank-You Writer. basically the idea is that an NGO has a spreadsheet of donations and they want to see insights from it and also automatically write thank you messages to the donors.
+i have to use an excel or csv file with columns like donation_id, donor_ref, campaign, amount, donated_on, donor_type, and first_time. 
+can you help me break this down into tasks? i need to first generate fake data to test it, then write code to read the file and calculate things like total
+money raised and top campaigns, and then connect an AI to write personalized thank you emails based on whether they are a first time donor or regular donor. 
+also i need a simple frontend or UI where someone can upload the file and see the results. tell me the steps to build this from scratch.
+
+Task 1:
+
+i dont have real NGO data so can you make me a sample dataset in csv or excel format? it needs these exact columns: donation_id, donor_ref, campaign, amount, donated_on, donor_type, first_time. make around 30 rows with realistic looking dates, different donation amounts, and mix up whether first_time is true or false so i can test my code properly.
+
+Task 2: 
+
+okay now write me a simple python script that takes that donations excel file and reads it. i want it to calculate the total donation amount, find out which campaign made the most money, and count how many first time donors there are. just print the results in the terminal for now and keep the code easy to understand because im still learning.
+
+Task 3: 
+
+now i need to add the AI part. using the data from each row, can you show me how to call an AI API (like gemini or openai) to write a short thank you note for each donor? if first_time is true, the message should welcome them to the NGO. if donor_type is corporate, make it sound a bit more professional. give me the code for just this function.

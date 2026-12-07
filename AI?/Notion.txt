@@ -19,3 +19,8 @@ okay now write me a simple python script that takes that donations excel file an
 Task 3: 
 
 now i need to add the AI part. using the data from each row, can you show me how to call an AI API (like gemini or openai) to write a short thank you note for each donor? if first_time is true, the message should welcome them to the NGO. if donor_type is corporate, make it sound a bit more professional. give me the code for just this function.
+
+
+
+
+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

@@ -1,1 +1,21 @@
+java 8 features:
 
+enum:it is a special data type used to define fixed set of named constants.
+
+            method                                                purpose
+          1.values                                         return all the enum constant 
+          2.valueOf                                        converts the string into enum constant
+          3.name()                                         will return what is initailzed in the object
+          4.ordinal()                                      it will return the index value of the enum value...
+
+final():
+variable:can't be reassigned.
+intialized ones ..either during declaration or inside a constructor..
+method can't be overriden
+class -can't be inherited
+
+Lambda Function:
+functional interface: 
+ interface with one exactly avs method 
+lambda expression:
+ used to implement fucntional interface.

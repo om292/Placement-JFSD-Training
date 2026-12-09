@@ -11,7 +11,7 @@ enum:it is a special data type used to define fixed set of named constants.
 final():
 variable:can't be reassigned.
 intialized ones ..either during declaration or inside a constructor..
-method can't be overriden
+method can't be overriden            
 class -can't be inherited
 
 Lambda Function:
